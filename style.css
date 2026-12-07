@@ -27,3 +27,13 @@ input[type=file]{font-size:13px;max-width:100%}
 section.fade{animation:f .8s ease both}
 @keyframes f{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 footer{text-align:center;padding:20px;font-size:13px;color:#7a5a5a}
+.foto-profil{
+  width:120px;
+  height:120px;
+  border-radius:50%;
+  object-fit:cover;
+  object-position:center top;
+  display:block;
+  margin-bottom:12px;
+  border:3px solid #d9b3b0;
+}
